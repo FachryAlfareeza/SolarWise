@@ -53,3 +53,7 @@ Luas area menentukan jumlah panel yang dapat dipasang. Data iradiasi ditentukan 
 ### Entity Relationship Diagram
 
 ![Entity Relationship Diagram](Modul3_DesainClass/ERD_SolarWise.png)
+
+### Use Case Diagram
+
+![Use Case Diagram](Modul3_DesainClass/useCase.png)
