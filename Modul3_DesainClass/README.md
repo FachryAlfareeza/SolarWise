@@ -15,3 +15,7 @@ Front-End Developer: Monica Anastasya Dantina - 24/544527/TK/60525
 ### Entity Relationship Diagram
 
 ![Entity Relationship Diagram](ERD_SolarWise.png)
+
+### Use Case Diagram
+
+![Use Case Diagram](useCase.png)
